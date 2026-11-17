@@ -1,0 +1,14 @@
+{
+  "name": "אמיר בליזובסקי | אמן חושים",
+  "short_name": "אמיר בליזובסקי",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c1322",
+  "theme_color": "#0c1322",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
